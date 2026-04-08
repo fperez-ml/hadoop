@@ -1,0 +1,10 @@
+__pycache__
+build
+.vscode/
+
+
+
+#### Custom configuration
+data/*
+!data/.gitkeep
+ambari-repo/
